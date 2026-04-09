@@ -1,1 +1,1 @@
-Mi Presentación
+Oña, soy Lautaro o la reencarnación de Kurt Cobain. Soy un Chud Trucel Mogger y mi Steam es 'https://steamcommunity.com/id/KurtieW/' Por si quieren ver juegos que no son normies.
